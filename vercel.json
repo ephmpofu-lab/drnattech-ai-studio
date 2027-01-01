@@ -5,12 +5,56 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "redirects": [
-    { "source": "/about", "destination": "/#about", "permanent": false },
-    { "source": "/portfolio", "destination": "/#work", "permanent": false },
-    { "source": "/publications", "destination": "/#credentials", "permanent": false },
-    { "source": "/contact", "destination": "/#contact", "permanent": false },
-    { "source": "/ai-strategy", "destination": "/", "permanent": false },
-    { "source": "/ai-agent", "destination": "/", "permanent": false },
-    { "source": "/insights", "destination": "/", "permanent": false }
+    {
+      "source": "/about",
+      "destination": "/#about",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/#work",
+      "permanent": true
+    },
+    {
+      "source": "/publications",
+      "destination": "/#about",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/de",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/de/about",
+      "destination": "/#about",
+      "permanent": true
+    },
+    {
+      "source": "/de/portfolio",
+      "destination": "/#work",
+      "permanent": true
+    },
+    {
+      "source": "/de/contact",
+      "destination": "/#contact",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/documents/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
   ]
 }
