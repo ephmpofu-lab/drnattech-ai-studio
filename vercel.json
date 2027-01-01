@@ -2,10 +2,109 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
-    "api/chat.js": { "maxDuration": 60 },
-    "api/stats.js": { "maxDuration": 15 }
+    "api/chat.js": {
+      "maxDuration": 60
+    },
+    "api/stats.js": {
+      "maxDuration": 15
+    }
   },
   "rewrites": [
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/ai-agent",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/insights",
+      "destination": "/publications",
+      "permanent": true
+    },
+    {
+      "source": "/insights/:slug",
+      "destination": "/publications",
+      "permanent": true
+    },
+    {
+      "source": "/aisa",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/aisa-v2",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/frameworks",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/:slug",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/de/ai-agent",
+      "destination": "/de/contact",
+      "permanent": true
+    },
+    {
+      "source": "/de/insights",
+      "destination": "/de/publications",
+      "permanent": true
+    },
+    {
+      "source": "/de/insights/:slug",
+      "destination": "/de/publications",
+      "permanent": true
+    },
+    {
+      "source": "/de/aisa",
+      "destination": "/de/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/de/aisa-v2",
+      "destination": "/de/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/de/frameworks",
+      "destination": "/de/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/de/portfolio/:slug",
+      "destination": "/de/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/frameworks-skaido",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/frameworks-three-structural-laws",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/de/frameworks-skaido",
+      "destination": "/de/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/de/frameworks-three-structural-laws",
+      "destination": "/de/portfolio",
+      "permanent": true
+    }
   ]
 }

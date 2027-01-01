@@ -6,13 +6,12 @@ import {
   useRouter,
   useLocation,
   HeadContent,
+  redirect,
 } from "@tanstack/react-router";
 import { useEffect } from "react";
 
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import i18n, { localeFromPathname } from "../lib/i18n";
-import { FloatingAgentBubble } from "@/components/brand/FloatingAgentBubble";
-import { ReadingProgressBar } from "@/components/brand/ReadingProgressBar";
 import { usePageTracking } from "@/hooks/usePageTracking";
 
 void i18n;
@@ -91,34 +90,23 @@ function ErrorComponent({
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
-    meta: [
-      { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Dr.Nat.Tech — AI Solutions Architect" },
-      {
-        name: "description",
-        content:
-          "Enterprise AI systems that work in production. Intelligent automation built by Dr. Ephraim Mpofu.",
-      },
-      {
-        property: "og:title",
-        content: "Dr.Nat.Tech — AI Solutions Architect",
-      },
-      {
-        property: "og:description",
-        content: "Enterprise AI systems that work in production.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [
-      { rel: "alternate", hreflang: "en", href: "https://dr-ephraim-mpofu.com" },
-      { rel: "alternate", hreflang: "de", href: "https://dr-ephraim-mpofu.com/de" },
-      { rel: "alternate", hreflang: "x-default", href: "https://dr-ephraim-mpofu.com" },
-    ],
-  }),
-
+  beforeLoad: ({ location }) => {
+    const path = location.pathname.replace(/\/$/, "") || "/";
+    const german = path === "/de" || path.startsWith("/de/");
+    const base = german ? path.slice(3) || "/" : path;
+    const prefix = german ? "/de" : "";
+    let destination: string | undefined;
+    if (base === "/ai-agent") destination = prefix + "/contact";
+    else if (base === "/insights" || base.startsWith("/insights/")) destination = prefix + "/publications";
+    else if (base === "/aisa" || base === "/aisa-v2" || base === "/frameworks" || base.startsWith("/frameworks-") || base.startsWith("/portfolio/")) destination = prefix + "/portfolio";
+    if (destination) throw redirect({ href: destination, replace: true });
+  },
+  head: () => ({meta: [
+    { charSet: "utf-8" },
+    { name: "viewport", content: "width=device-width, initial-scale=1" },
+    { title: "Dr. Ephraim Mpofu | Programme & Project Management Specialist" },
+    { name: "description", content: "Environmental governance, research and international development. Evidence-led programme and project delivery." },
+  ]}),
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
   errorComponent: ErrorComponent,
@@ -141,7 +129,7 @@ function RootComponent() {
   return (
     <>
       <HeadContent />
-      <ReadingProgressBar />
+
       <a href="#main-content" className="skip-nav">
         Skip to main content
       </a>
@@ -149,7 +137,7 @@ function RootComponent() {
         <div id="main-content">
           <Outlet />
         </div>
-        <FloatingAgentBubble />
+
       </QueryClientProvider>
     </>
   );
