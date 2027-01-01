@@ -6,18 +6,13 @@
   "outputDirectory": "dist",
   "redirects": [
     {
-      "source": "/about",
-      "destination": "/#about",
-      "permanent": true
-    },
-    {
       "source": "/portfolio",
       "destination": "/#work",
       "permanent": true
     },
     {
       "source": "/publications",
-      "destination": "/#about",
+      "destination": "/#research",
       "permanent": true
     },
     {
@@ -32,7 +27,7 @@
     },
     {
       "source": "/de/about",
-      "destination": "/#about",
+      "destination": "/about",
       "permanent": true
     },
     {
@@ -56,5 +51,6 @@
         }
       ]
     }
-  ]
+  ],
+  "cleanUrls": true
 }
