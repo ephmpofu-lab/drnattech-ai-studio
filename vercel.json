@@ -1,11 +1,16 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm ci --ignore-scripts",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "functions": {
-    "api/chat.js": { "maxDuration": 60 },
-    "api/stats.js": { "maxDuration": 15 }
-  },
-  "rewrites": [
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  "redirects": [
+    { "source": "/about", "destination": "/#about", "permanent": false },
+    { "source": "/portfolio", "destination": "/#work", "permanent": false },
+    { "source": "/publications", "destination": "/#credentials", "permanent": false },
+    { "source": "/contact", "destination": "/#contact", "permanent": false },
+    { "source": "/ai-strategy", "destination": "/", "permanent": false },
+    { "source": "/ai-agent", "destination": "/", "permanent": false },
+    { "source": "/insights", "destination": "/", "permanent": false }
   ]
 }
