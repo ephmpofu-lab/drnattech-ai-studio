@@ -11,11 +11,6 @@
       "permanent": true
     },
     {
-      "source": "/publications",
-      "destination": "/#research",
-      "permanent": true
-    },
-    {
       "source": "/contact",
       "destination": "/#contact",
       "permanent": true
