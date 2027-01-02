@@ -1,0 +1,142 @@
+
+/* Editorial typography and responsive rhythm. All content and links are retained. */
+:root {
+  --type-body: 16px;
+  --type-caption: 13px;
+  --type-meta: 13px;
+  --type-section: clamp(26px, 2.5vw, 34px);
+  --space-section: 36px;
+}
+body {font-size:var(--type-body);line-height:1.55}
+body h1, body h2, body h3, body h4 {font-weight:400}
+body h1 {line-height:1.14;letter-spacing:-.025em}
+body h2 {line-height:1.18;letter-spacing:-.025em}
+body h3, body h4 {line-height:1.3}
+body a, body summary, body button {font-weight:400}
+.header .desktop-nav a,.header .mobile-menu nav a {font-size:15px;font-weight:400}
+.header .desktop-nav a[aria-current="page"] {font-weight:500}
+.hero h1 {font-size:clamp(32px,3vw,41px);font-weight:400;line-height:1.14;letter-spacing:-.025em}
+.hero .subtitle {font-size:18px;font-weight:400;line-height:1.42;margin:10px 0}
+.hero p:not(.based-in):not(.subtitle) {font-size:16px;line-height:1.55;margin-bottom:12px}
+.based-in {font-weight:400}
+.hero-actions .button,.hero-actions .icon-action,.about-actions a,.credential-intro .button {font-weight:500}
+.hero .wrap {align-items:center;gap:clamp(20px,3vw,40px)}
+.section,.about-impact,.about-strengths {padding:var(--space-section) 0}
+.section h2,.about-strengths h2,.about-impact h2,#professional-journey h2,.pub-list-header h2,#international h2 {font-size:var(--type-section);font-weight:400;line-height:1.18;margin-bottom:14px}
+.competency-heading h2,.pub-list-header h2 {margin-bottom:0}
+.competency-heading>a {font-size:14px;font-weight:400}
+.metrics .metric strong,.metric:last-child strong {font-weight:400;font-size:clamp(28px,3.2vw,38px);line-height:1.1}
+.metrics .metric span {font-size:14px;line-height:1.4}
+#competencies .comp-title {font:400 19px/1.3 Georgia,serif;letter-spacing:-.015em;overflow-wrap:normal}
+#competencies .comp-metric {font-size:14px;line-height:1.4}
+#competencies .competency h3 .disclosure-symbol {font-weight:400}
+#competencies .competency h3 .skill-disclosure {min-height:164px;gap:9px}
+#competencies .skill-evidence-heading h3 {font-size:22px;font-weight:400}
+#competencies .skill-summary {font-size:14px;font-weight:400;line-height:1.5}
+#competencies .skill-evidence p,#competencies .skill-sector-grid p {font-size:15px;line-height:1.55}
+#competencies .skill-evidence-links a,#competencies .skill-sector-grid a {font-size:14px;font-weight:400}
+#competencies .skill-flow span,.skill-metrics span {font-size:13px;font-weight:400}
+#competencies .skill-sector-photo figcaption,#competencies .skill-analysis-photo figcaption,
+#competencies .skill-evidence .skill-photo figcaption,#competencies .teaching-evidence-photos figcaption,
+#competencies .skill-sector-photo figcaption a {font-size:13px;font-weight:400;line-height:1.4}
+.skill-metrics strong,.skill-flow strong,.skill-country-grid {font-weight:400}
+.logos .rail-heading h2 {font-size:14px;font-weight:400;line-height:1.4}
+.logos .logo small {font-size:13px;line-height:1.35}
+.case-heading h3 {font:400 23px/1.25 Georgia,serif}
+.case-track .case h3,.work .current-role h3,.feature h3 {font-weight:400;line-height:1.3;font-size:21px}
+.case-track .case p,.feature p,.research p,.credentials p {font-size:15px;line-height:1.55}
+.case-track .case .meta,.landscape-case .location-line,.feature .meta {font-size:13px;font-weight:400;line-height:1.4}
+.case-media {grid-template-rows:auto minmax(36px,auto);gap:7px;margin-bottom:12px}
+.case-media figcaption,.map-detail figcaption,.about-intro figcaption,.impact-grid figcaption,figcaption {font-size:var(--type-caption);line-height:1.4;font-weight:400}
+.case-media figcaption a,figcaption a {font-weight:400}
+.case-track .case details summary,.feature details summary,.credentials details summary,.toolkit summary,.research summary {font-size:15px;font-weight:400;line-height:1.4;min-height:44px}
+.landscape-case .subprojects h4 {font-size:16px;font-weight:400}
+.landscape-case .subprojects p {font-size:15px}
+.landscape-scope .mini strong,.mini strong {font-weight:400}
+.landscape-scope .mini span,.mini span {font-size:13px;line-height:1.4;font-weight:400}
+.research .publication-title {font-size:15px;font-weight:400;line-height:1.45}
+.research .publication-card small,.publication-journal {font-size:13px;font-weight:400;line-height:1.4}
+.publication-panel h3 {font:400 24px/1.25 Georgia,serif}
+#international .exp-detail h3 {font-size:18px;font-weight:400}
+#international .exp-more {font-size:14px;font-weight:400}
+#international .exp-detail p {font-size:15px;line-height:1.5}
+#international .exp-detail .exp-credit {font-size:12px;line-height:1.4}
+#international .exp-flag {font-weight:400;font-size:11px}
+#international .exp-map-surface {position:absolute;inset:0}
+.about-intro h1,.pub-hero h1 {font-size:clamp(32px,3.4vw,42px);font-weight:400}
+.about-label {font-size:14px;font-weight:400}
+.about-intro p,.about-intro .lead,.strength-grid p,.about-impact p {font-size:16px;line-height:1.55}
+.strength-grid h3 {font:400 21px/1.3 Georgia,serif;margin:0 0 7px}
+.strength-grid {gap:22px 40px}
+.strength-grid a {font-size:14px;font-weight:400;min-height:44px}
+#professional-journey .journey-stage h3 {font-size:15px;font-weight:400}
+#professional-journey .journey-metric,.pub-stat strong {font-weight:400}
+#professional-journey .journey-unit {font-size:13px;line-height:1.4}
+#professional-journey .journey-detail-context,#professional-journey #journey-detail-extra {font-size:13px;font-weight:400}
+#professional-journey .journey-detail-header h3 {font-size:19px;font-weight:400;line-height:1.3}
+#professional-journey #journey-detail-text {font-size:15px;line-height:1.5}
+#professional-journey #journey-project-link {font-size:14px;font-weight:400}
+#professional-journey .journey-photo figcaption {font-size:13px;line-height:1.4}
+#professional-journey .journey-logo {font-weight:400}
+.pub-hero .pub-lead {font-size:16px;line-height:1.55}
+.pub-stat>span {font-size:14px;line-height:1.4}
+.pub-hero-foot p,.pub-profile-link {font-size:13px;font-weight:400}
+.pub-bar-year {font-size:12px}
+.pub-first-copy strong {font-weight:400}
+.pub-first-copy>span,.pub-first-action {font-size:14px;font-weight:400}
+.pub-filter {font-size:14px;font-weight:400;min-height:44px}
+.pub-filter[aria-pressed="true"] {font-weight:500}
+.pub-list {align-items:stretch}
+.pub-record {display:flex;flex-direction:column;min-width:0}
+.pub-record-body {display:flex;flex-direction:column;flex:1}
+.pub-record h3 {font:400 20px/1.3 Georgia,serif;letter-spacing:-.012em}
+.pub-record h3 a {font-weight:400}
+.pub-meta,.pub-journal,.pub-image-label {font-size:13px;font-weight:400;line-height:1.4}
+.pub-details {margin-top:auto}
+.pub-details summary {font-size:14px;font-weight:400;min-height:44px}
+.pub-details p,.pub-details p.pub-authors,.pub-details .pub-figure-credit {font-size:13px;line-height:1.5}
+.pub-carousel-tools button,#professional-journey .journey-arrows button {width:44px;height:44px}
+@media(max-width:760px) {
+  :root {--space-section:28px;--type-section:26px}
+  .hero h1 {font-size:clamp(25px,6.6vw,30px);line-height:1.16}
+  .hero .subtitle {font-size:16px;margin:9px 0;line-height:1.45}
+  .hero .wrap {gap:14px}
+  .metrics .metric strong,.metric:last-child strong {font-size:clamp(22px,6vw,28px)}
+  .metrics .metric span {font-size:13px;line-height:1.35}
+  #competencies .comp-title {font-size:16px;line-height:1.3;letter-spacing:0}
+  #competencies .comp-metric {font-size:13px;line-height:1.4}
+  #competencies .competency h3 .skill-disclosure {min-height:152px;padding:12px 10px;gap:8px}
+  #competencies .skill-evidence-heading h3 {font-size:20px}
+  .case-heading h3 {font-size:21px}
+  .case-track .case h3,.work .current-role h3,.feature h3 {font-size:20px}
+  .case-media {grid-template-rows:auto auto}
+  .credential-intro h2 {font-size:26px}
+  .credential-intro p {font-size:15px}
+  .about-intro h1,.pub-hero h1 {font-size:clamp(28px,7vw,34px)}
+  .strength-grid {gap:20px}
+  .strength-grid h3 {font-size:20px}
+  #professional-journey .journey-stage h3 {font-size:13px;min-height:34px}
+  #professional-journey .journey-unit {font-size:12px}
+  #professional-journey .journey-details {grid-template-columns:1fr;gap:10px;padding:12px}
+  #professional-journey .journey-photo {max-width:100%}
+  #professional-journey .journey-photo img {max-height:180px;object-fit:contain}
+  #professional-journey .journey-close {width:44px;height:44px}
+  #international .experience-map {aspect-ratio:auto;min-height:0;display:grid;overflow:hidden}
+  #international .exp-map-surface {position:relative;inset:auto;aspect-ratio:1000/820;min-height:270px;overflow:hidden}
+  #international .exp-detail {position:relative;inset:auto;width:auto;max-width:none;max-height:none;overflow:visible;margin:0;border:0;border-top:1px solid #c5d4c0;box-shadow:none;border-radius:0;padding:13px;gap:8px}
+  #international .exp-detail[hidden] {display:none}
+  #international .exp-photo {height:clamp(115px,40vw,175px)}
+  #international .exp-close {width:44px;height:44px}
+  #international .exp-flag {font-size:10px;padding:3px;gap:2px;min-height:44px;min-width:44px}
+  .pub-stat>span {font-size:13px}
+  .pub-bar-year {font-size:11px}
+  .pub-record h3 {font-size:19px}
+  .pub-first-copy>span,.pub-first-action {font-size:13px}
+}
+@media(max-width:360px) {
+  #competencies .comp-title {font-size:15px}
+  #competencies .comp-metric {font-size:12px}
+  .metrics .metric span {font-size:12px}
+  .pub-first-action {white-space:normal}
+  #international .exp-flag {font-size:9px}
+}
